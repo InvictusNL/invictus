@@ -1,31 +1,57 @@
 <img src="img/invictus.png" width="96" alt="Invictus-logo: een octopus die een server vasthoudt">
 
-# Invictus
+# Invictus: minder zoeken, onthouden en plannen
 
-Mijn eigen server, met een persoonlijke AI-assistent en zelfgebouwde apps voor notities, agenda en mail. Hier lees je wat ik heb gebouwd en waarom. De broncode van de meeste apps is privé.
+Je notities staan overal, goede ideeën verdwijnen en je week zit vol voordat je het doorhebt. Invictus geeft je een eigen AI-assistent en apps die samen het overzicht bewaren.
 
-**Zelf gebruiken?** Ik maak Invictus klaar als abonnement. Mail naar [lucas@fenstra.tech](mailto:lucas@fenstra.tech).
+**Herken je dit?**
 
-| Sapio: je eigen Jarvis | Nota: van gedachte naar plan |
-|---|---|
-| <img src="img/sapio.png" width="300" alt="Sapio zoekt openstaande punten op en stelt een afspraak voor"> | <img src="img/nota.png" width="300" alt="Nota met een idee en de uitwerking door AI"> |
-| Kent je agenda en notities, beantwoordt vragen en doet voorstellen die je met één tik goedkeurt. | Spreek onderweg iets in. De server schrijft het uit en AI maakt er op verzoek een plan van. |
+- [Je weet dat je het hebt opgeschreven, maar niet waar](#waar-had-ik-dat-ook-alweer-opgeschreven)
+- [Je beste ideeën komen als je niets kunt opschrijven](#ik-had-net-een-goed-idee)
+- [Je week loopt steeds vol](#wanneer-moet-ik-dit-nog-doen)
+- [Je wisselt de hele dag tussen mailaccounts](#in-welke-inbox-stond-die-mail)
 
-**Agenda** zoekt vrije momenten voor wat je wilt doen en waarschuwt als morgen te vol wordt.
+## Waar had ik dat ook alweer opgeschreven?
 
-![De assistent in Agenda stelt twee momenten voor om te studeren](img/agenda.png)
+Vraag het aan **Sapio**, je eigen Jarvis. Hij kent je agenda en notities en zoekt uit wat er nog openstaat. Moet er iets veranderen, dan doet hij een voorstel. Er gebeurt niets zonder jouw akkoord.
 
-**UnaMail** brengt al je mailaccounts samen in één inbox en blokkeert trackers.
+<img src="img/sapio.png" width="320" alt="Sapio vindt openstaande punten voor een offerte in een notitie en stelt een afspraak voor">
+
+## Ik had net een goed idee
+
+Spreek het in met **Nota**, in de auto of tijdens het wandelen. Je opname wordt tekst op de server zelf. Met één knop maakt AI er een plan van, met eerste stappen en vragen om over na te denken.
+
+<img src="img/nota.png" width="320" alt="Nota met een kort idee en daaronder de uitwerking door AI">
+
+## Wanneer moet ik dit nog doen?
+
+Typ "plan 4 uur studeren deze week" en **Agenda** zoekt de vrije momenten. Wordt morgen te vol, dan krijg je de avond ervoor een seintje.
+
+![De assistent in Agenda stelt twee momenten voor en legt uit waarom ze passen](img/agenda.png)
+
+## In welke inbox stond die mail?
+
+**UnaMail** zet privé, werk en school in één inbox. Trackers die meekijken of je een mail opent, worden geblokkeerd.
 
 ![UnaMail met drie accounts in één inbox](img/unamail.png)
 
 *Alle gegevens op de afbeeldingen zijn verzonnen.*
 
-## Waarom
+## Wil je dit ook?
 
-Mijn mail, agenda en notities stonden verspreid over allerlei diensten, elk met een eigen account en eigen voorwaarden. Ik wilde één plek waar ik zelf bepaal wat er met mijn gegevens gebeurt.
+Ik gebruik Invictus nu zelf en maak het klaar voor anderen, als abonnement vanaf € 7,99 per maand. De assistent en de extra apps komen in een uitgebreider abonnement; die prijs volgt nog.
 
-## Hoe het in elkaar zit
+**[Mail me wat jou nu tijd of moeite kost](mailto:lucas@fenstra.tech?subject=Invictus)**, dan laat ik weten of Invictus kan helpen en wanneer er plek is. Dat verplicht je tot niets.
+
+## Wat gebeurt er met mijn gegevens?
+
+- Je spraakopnames worden op de server zelf uitgeschreven.
+- Gebruik je een AI-functie, dan gaat de tekst die daarvoor nodig is naar Claude, van het bedrijf Anthropic.
+- Gebruik je die functies niet, dan wordt er niets naar de AI gestuurd.
+
+## Voor wie wil weten hoe het werkt
+
+Invictus draait op mijn eigen server. De broncode van de meeste apps is privé.
 
 ```mermaid
 flowchart LR
@@ -39,7 +65,7 @@ flowchart LR
 - Privé, algemeen en publiek hebben elk een eigen netwerk. Een publieke website kan niet bij privégegevens.
 - De privé-apps zijn alleen via een VPN bereikbaar.
 
-## De apps
+### De apps
 
 | App | Wat het doet | Techniek |
 |---|---|---|
@@ -53,7 +79,7 @@ flowchart LR
 
 Van de laatste twee is de broncode wel te bekijken.
 
-## Drie problemen die ik oploste
+### Drie technische problemen die ik oploste
 
 **Mail van vreemden veilig tonen.** Een e-mail kan scripts en trackers bevatten. De server haalt die eruit, en de browser toont het bericht in een afgesloten kader waarin geen scripts mogen draaien.
 
